@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="parking_green">#4CAF50</color>
+    <color name="parking_green_dark">#388E3C</color>
+    <color name="parking_green_light">#E8F5E9</color>
+    <color name="parking_blue">#2196F3</color>
+    <color name="background_light">#F5F7FA</color>
+    <color name="text_main">#2D3436</color>
+    <color name="text_secondary">#636E72</color>
+</resources>
